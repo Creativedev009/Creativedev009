@@ -78,7 +78,7 @@ Type a sentence, get a clean editable invoice, print to PDF. Works offline with 
 <tr>
 <td width="50%" valign="top">
 
-### 🔄 [Enrolment Sync](https://github.com/Creativedev009/moodle-assignment)
+### 🔄 [Enrolment Sync](https://github.com/Creativedev009/enrolment-sync)
 **CSV to PostgreSQL, safely, at scale**
 
 Upload → parse → validate → diff preview → apply in one locked transaction. 200,000 rows previewed in about 11 seconds. Web UI, CLI, HTTP API and MCP server.
