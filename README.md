@@ -1,32 +1,134 @@
-# Hi, I'm Jasmeet 👋
+<div align="center">
 
-**I build WordPress, WooCommerce and Shopify sites, and add AI where it saves real time.**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4a0e24,55:7a1738,100:b03a5b&height=220&section=header&text=Jasmeet%20Saini&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=WordPress%20%C2%B7%20WooCommerce%20%C2%B7%20Shopify%20%C2%B7%20AI%20Apps&descSize=19&descAlignY=58&animation=fadeIn" alt="Jasmeet Saini - WordPress, WooCommerce, Shopify and AI app developer" width="100%" />
 
-I'm a web developer in Chandigarh, India, working remotely with clients in the USA, Canada, Europe, South Africa and India. Six years of WordPress, five years of Shopify.
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=700&color=7A1738&center=true&vCenter=true&width=720&lines=I+build+stores+and+sites+that+sell.;Custom+WordPress+plugins%2C+not+plugin+piles.;Shopify+themes+in+Liquid%2C+pixel+to+checkout.;AI+tools+that+save+real+hours%2C+not+demos." alt="What I build" /></a>
 
-[**See my work**](https://creativesolutiondev.com) · [**Hire me on Upwork**](https://www.upwork.com/freelancers/~01d2ca4e9a84d98839) · [**LinkedIn**](https://www.linkedin.com/in/jasmeet-saini-aa326320a)
+**6+ years WordPress · 5+ years Shopify · clients in the USA, Canada, Europe, South Africa and India**
 
-### What I can help with
+**Open to remote roles and freelance projects · Start immediately · US and EU time overlap**
 
-- **WordPress and WooCommerce:** custom plugins, Elementor pages from your Figma designs, repairs, speed and technical SEO
-- **Shopify:** theme building and changes in Liquid, store setup
-- **AI and automation:** chatbots, MCP servers, Claude Code setup, and workflows in n8n, Make and Zapier
+<br />
 
-### Work I'm proud of
+<a href="https://creativesolutiondev.com"><img src="https://img.shields.io/badge/Portfolio-creativesolutiondev.com-7A1738?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/jasmeet-saini-aa326320a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.upwork.com/freelancers/~01d2ca4e9a84d98839"><img src="https://img.shields.io/badge/Upwork-Hire_Me-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
+<a href="https://www.fiverr.com/jasmine_saini"><img src="https://img.shields.io/badge/Fiverr-Orders-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" /></a>
 
-- **[GSTLayer](https://wordpress.org/plugins/gstlayer/):** a WooCommerce plugin for Indian tax invoices. It passed the WordPress.org review and is live there.
-- **US health website:** lead developer since February 2024. Custom plugins for a pain quiz, a points and badges system, and a contributor portal, with more than 40 releases.
-- **[My portfolio](https://creativesolutiondev.com):** hand-built, with no page builder.
+</div>
 
-### Tools I use
+---
 
-`PHP` `JavaScript` `TypeScript` `React` `Node.js` `Python` `MySQL` `WordPress` `WooCommerce` `Shopify Liquid` `Elementor` `Claude API` `Cloudflare Workers` `Git`
+## Proof, not promises
 
-### How I work
+| | |
+|---|---|
+| 🧩 **A plugin live on WordPress.org** | [GSTLayer](https://wordpress.org/plugins/gstlayer/) passed the official review. Real tax logic, real security checks, no tracking. |
+| 🏥 **Lead developer, US health platform** | Custom plugins for a diagnostic quiz, points and badges, and a contributor portal. 40+ releases shipped since Feb 2024. |
+| 🛒 **Stores that take money** | WooCommerce and Shopify builds with checkout, payments, invoices and tracking wired end to end. |
+| 🤖 **AI that does work** | MCP servers, Claude integrations and automations that run inside real products, with a human check before anything is written. |
 
-I test on a staging copy first, explain things in plain English, and keep a way to roll back every release.
+## Featured work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧾 [GSTLayer](https://github.com/Creativedev009/gstlayer)
+**GST invoices for WooCommerce, live on WordPress.org**
+
+One-click CGST / SGST / IGST tax rates, HSN codes, GSTIN validation at block and classic checkout, sequential Rule 46 PDF invoices, HSN reports. Zero external requests.
+
+`PHP` `WooCommerce` `HPOS` `dompdf`
+
+[**Install free →**](https://wordpress.org/plugins/gstlayer/)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔄 [Enrolment Sync](https://github.com/Creativedev009/moodle-assignment)
+**CSV to PostgreSQL, safely, at scale**
+
+Upload → parse → validate → diff preview → apply. Every row classified before a single write, applied in one locked transaction. 200,000 rows previewed in about 11 seconds. Web UI, CLI, HTTP API and an MCP server on one core.
+
+`PHP 8.4` `React` `TypeScript` `PostgreSQL` `MCP`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎯 US health platform
+**Quiz, community and rewards, built as custom plugins**
+
+Interactive diagnostic quiz funnel, WooCommerce store, XP points and badges, contributor portal. Lead developer since February 2024, 40+ releases, staging first, rollback ready.
+
+`WordPress` `WooCommerce` `Elementor` `Custom plugins`
+
+</td>
+<td width="50%" valign="top">
+
+### 📐 Consulting intake platform
+**Multi-step forms that turn visitors into booked calls**
+
+Guided intake flow, lead capture and follow-up automation for a North American consulting business, plus a hand-built portfolio site with no page builder at [creativesolutiondev.com](https://creativesolutiondev.com).
+
+`WordPress` `Forms` `Automation` `Technical SEO`
+
+</td>
+</tr>
+</table>
+
+## What clients hire me for
+
+- **WordPress and WooCommerce:** custom plugins, Elementor builds from Figma, quiz and funnel systems, repairs, speed and technical SEO
+- **Shopify:** Liquid theme building and changes, store setup, product and checkout fixes
+- **React and Next.js:** dashboards, tools and AI-powered web apps
+- **AI and automation:** chatbots, MCP servers, Claude Code setup, n8n / Make / Zapier workflows
+
+## My stack
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+
+<img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress" />
+<img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" alt="WooCommerce" />
+<img src="https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white" alt="Shopify" />
+<img src="https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white" alt="Elementor" />
+<img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+<img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+
+</div>
+
+## How I work
+
+1. **Staging first.** Nothing touches your live site until it works on a copy.
+2. **Plain English.** You always know what changed, why, and what it costs.
+3. **Rollback ready.** Every release can be undone. No glitches left behind.
+4. **Daily updates.** You never have to chase me for status.
 
 > "Great help, did exactly as I needed and helped me to meet my very urgent timeline."
-> Ryan P., Netherlands, on Upwork
+> **Ryan P., Netherlands, on Upwork**
 
-**Have a project or a role in mind?** [Get in touch through my portfolio](https://creativesolutiondev.com).
+<div align="center">
+
+### Have a project or a role in mind?
+
+**[See my work](https://creativesolutiondev.com)** · **[Message me on LinkedIn](https://www.linkedin.com/in/jasmeet-saini-aa326320a)** · **[Hire me on Upwork](https://www.upwork.com/freelancers/~01d2ca4e9a84d98839)**
+
+📍 Chandigarh, India · 🌍 Remote worldwide · 🎓 MCA, Computer Applications
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:b03a5b,55:7a1738,100:4a0e24&height=110&section=footer" alt="" width="100%" />
+
+</div>
