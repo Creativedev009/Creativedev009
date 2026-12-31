@@ -37,43 +37,63 @@
 ### 🧾 [GSTLayer](https://github.com/Creativedev009/gstlayer)
 **GST invoices for WooCommerce, live on WordPress.org**
 
-One-click CGST / SGST / IGST tax rates, HSN codes, GSTIN validation at block and classic checkout, sequential Rule 46 PDF invoices, HSN reports. Zero external requests.
+One-click CGST / SGST / IGST tax rates, HSN codes, GSTIN validation at checkout, sequential Rule 46 PDF invoices. Zero external requests.
 
-`PHP` `WooCommerce` `HPOS` `dompdf`
-
-[**Install free →**](https://wordpress.org/plugins/gstlayer/)
+`PHP` `WooCommerce` `HPOS` · [**Install free →**](https://wordpress.org/plugins/gstlayer/)
 
 </td>
 <td width="50%" valign="top">
 
-### 🔄 [Enrolment Sync](https://github.com/Creativedev009/moodle-assignment)
-**CSV to PostgreSQL, safely, at scale**
+### 🎯 [WooCommerce Quiz Funnel](https://github.com/Creativedev009/woocommerce-quiz-funnel)
+**Product-finder quiz plugin for WooCommerce**
 
-Upload → parse → validate → diff preview → apply. Every row classified before a single write, applied in one locked transaction. 200,000 rows previewed in about 11 seconds. Web UI, CLI, HTTP API and an MCP server on one core.
+Answer a few questions, get matched products with add-to-cart. Shortcode and Gutenberg block, admin-editable questions, optional email capture, no tracking.
 
-`PHP 8.4` `React` `TypeScript` `PostgreSQL` `MCP`
+`PHP` `WordPress` `WooCommerce` `JavaScript`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🎯 US health platform
-**Quiz, community and rewards, built as custom plugins**
+### 🛍️ [Shopify Liquid Sections](https://github.com/Creativedev009/shopify-liquid-sections)
+**6 free Online Store 2.0 sections for Dawn**
 
-Interactive diagnostic quiz funnel, WooCommerce store, XP points and badges, contributor portal. Lead developer since February 2024, 40+ releases, staging first, rollback ready.
+Sticky add to cart, before/after slider, FAQ accordion with schema, countdown timer, trust badges, shoppable video. No apps, no jQuery.
 
-`WordPress` `WooCommerce` `Elementor` `Custom plugins`
+`Shopify` `Liquid` `Dawn` `JavaScript`
 
 </td>
 <td width="50%" valign="top">
 
-### 📐 Consulting intake platform
-**Multi-step forms that turn visitors into booked calls**
+### 🤖 [Prompt to Invoice](https://github.com/Creativedev009/prompt-to-invoice)
+**AI invoice generator, one sentence to invoice**
 
-Guided intake flow, lead capture and follow-up automation for a North American consulting business, plus a hand-built portfolio site with no page builder at [creativesolutiondev.com](https://creativesolutiondev.com).
+Type a sentence, get a clean editable invoice, print to PDF. Works offline with a built-in parser, optional Claude API mode. Parser tests included.
 
-`WordPress` `Forms` `Automation` `Technical SEO`
+`Next.js` `React` `TypeScript` `Claude API`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔄 [Enrolment Sync](https://github.com/Creativedev009/moodle-assignment)
+**CSV to PostgreSQL, safely, at scale**
+
+Upload → parse → validate → diff preview → apply in one locked transaction. 200,000 rows previewed in about 11 seconds. Web UI, CLI, HTTP API and MCP server.
+
+`PHP 8.4` `React` `PostgreSQL` `MCP`
+
+</td>
+<td width="50%" valign="top">
+
+### 🏥 US health platform
+**Quiz, community and rewards, built as custom plugins**
+
+Interactive diagnostic quiz funnel, WooCommerce store, XP points and badges, contributor portal. Lead developer since February 2024, 40+ releases.
+
+`WordPress` `WooCommerce` `Elementor` `Custom plugins`
 
 </td>
 </tr>
